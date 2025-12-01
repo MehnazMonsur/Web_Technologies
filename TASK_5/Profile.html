@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Profile — Mehnaz Binte Monsur</title>
+
+  <meta name="author" content="Mehnaz Binte Monsur" />
+  <meta name="description" content="Profile page showcasing skills, portfolio, and strengths." />
+  <meta name="keywords" content="Mehnaz, profile, portfolio, web development" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1 class="site-title">Profile</h1>
+
+      <nav aria-label="Primary navigation" class="site-nav">
+        <ul>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Profile.html" class="active">Profile</a></li>
+          <li><a href="Intro.html">Intro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- PROFILE CARD WITH PHOTO -->
+    <section class="section">
+      <div class="container">
+        <article class="profile-card">
+          <img src="Portfolio_1.png" alt="Profile Photo" class="profile-photo" width="180" />
+          <div>
+            <h3 class="profile-name">Mehnaz Binte Monsur</h3>
+            <div class="profile-details">
+              <p><strong>Department:</strong> Computer Science & Engineering (CSE)</p>
+              <p><strong>Student ID:</strong> 22-47952-2</p>
+              <p><strong>University:</strong> American International University-Bangladesh</p>
+              <p><strong>Email:</strong> mehnazmonsur01@gmail.com</p>
+            </div>
+            <p class="profile-bio">
+              I am a focused and curious CSE student who enjoys building clean and accessible
+              web interfaces. I love solving algorithmic challenges and learning new
+              technologies, including HTML5, PHP, data scraping, and data mining.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS CARD -->
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <header class="section-header">
+            <h2>Skills</h2>
+          </header>
+          <ul class="list">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Responsive Web Design</li>
+            <li>UI/UX Fundamentals</li>
+            <li>Problem Solving</li>
+            <li>Basic Python & Java</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO CARD -->
+    <section class="section">
+      <div class="container">
+        <div class="card">
+          <header class="section-header">
+            <h2>Portfolio</h2>
+          </header>
+          <ul class="list">
+            <li>Personal Portfolio Website (This Project)</li>
+            <li>Simple Kmart App (E-commerce using )</li>
+            <li>Basic Calculator App</li>
+            <li>Static Landing Page (HTML/CSS)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>
+        © <time id="year"></time> Mehnaz Binte Monsur. All rights reserved.
+        <span aria-hidden="true">•</span>
+        <a href="#top">Back to top</a>
+      </small>
+      <p class="email">Email: mehnazmonsur01@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

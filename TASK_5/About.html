@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>About — Mehnaz Binte Monsur</title>
+
+  <meta name="author" content="Mehnaz Binte Monsur" />
+  <meta name="description" content="About Me — Portfolio of Mehnaz Binte Monsur" />
+  <meta name="keywords" content="Mehnaz, portfolio, web development, about" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <h1 class="site-title">About Me</h1>
+
+      <nav aria-label="Primary navigation" class="site-nav">
+        <ul>
+          <li><a href="About.html" class="active">About</a></li>
+          <li><a href="Profile.html">Profile</a></li>
+          <li><a href="Intro.html">Intro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ABOUT SECTION -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>About Me</h2>
+        </header>
+
+        <article class="bio">
+          <p>
+            I’m Mehnaz Binte Monsur, a computer science student passionate about building clean,
+            modern, and accessible web applications. I enjoy improving my frontend skills and
+            learning how real-world applications are built.
+          </p>
+
+          <p class="highlights">
+            Interests: Web Development • UI/UX • Problem Solving • Data Analysis
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Education</h2>
+        </header>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Educational Qualifications</caption>
+            <thead>
+              <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>Result/CGPA</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>B.Sc in Computer Science (Ongoing)</td>
+                <td>American International University-Bangladesh</td>
+                <td>2022 – Present</td>
+                <td>CGPA 3.4</td>
+              </tr>
+
+              <tr>
+                <td>HSC</td>
+                <td>Mymmensignh Cantonment Public School and College</td>
+                <td>2020</td>
+                <td>GPA 5.00</td>
+              </tr>
+
+              <tr>
+                <td>SSC</td>
+                <td>Mymmensignh Cantonment Public School and College</td>
+                <td>2018</td>
+                <td>GPA 5.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Contact Me</h2>
+          <p>If you want to reach out, collaborate, or ask questions — feel free!</p>
+        </header>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <fieldset>
+            <legend>Your Details</legend>
+
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your Full Name" required />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email address" required />
+
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="How can I help?" />
+          </fieldset>
+
+          <fieldset>
+            <legend>Message</legend>
+            <label for="message" class="sr-only">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+          </fieldset>
+
+          <button type="submit" class="btn">Send Message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>
+        © <time id="year"></time> Mehnaz Binte Monsur. All rights reserved.
+        <span aria-hidden="true">•</span>
+        <a href="#top">Back to top</a>
+      </small>
+      <p class="email">Email: mehnazmonsur01@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

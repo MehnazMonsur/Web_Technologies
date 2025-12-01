@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hand in Hand Fundraiser</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #f5f7fa;
+    }
+    h2 {
+      color: #333;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      margin-top: 15px;
+    }
+    th, td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background: #007BFF;
+      color: white;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Hand in Hand Fundraiser</h2>
+
+  <form id="participantForm">
+    <label for="name">Participant Name:</label>
+    <input type="text" id="name" placeholder="Enter participant name" />
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" placeholder="Enter participant age" />
+
+    <button type="button" id="addParticipant">Submit</button>
+  </form>
+
+  <h3>Participants List</h3>
+  <table id="participantsTable">
+    <thead>
+      <tr><th>Name</th><th>Age</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <hr />
+
+  <h2>💝 Donation Form</h2>
+  <form id="donationForm">
+    <label>First Name*</label>
+    <input type="text" id="first_name" />
+
+    <label>Last Name*</label>
+    <input type="text" id="last_name" />
+
+    <label>Email*</label>
+    <input type="email" id="email" />
+
+    <label>Donation Amount*</label>
+    <div>
+      <input type="radio" name="amount" value="10" /> $10
+      <input type="radio" name="amount" value="25" /> $25
+      <input type="radio" name="amount" value="50" /> $50
+      <input type="radio" name="amount" value="Other" /> Other
+    </div>
+    <input type="number" id="other_amount" placeholder="Enter amount" class="hidden" />
+
+    <label><input type="checkbox" name="recurring" /> I am interested in giving on a regular basis</label>
+
+    <div class="recurring-fields hidden">
+      <label>Monthly Amount:</label>
+      <input type="number" name="monthly_amount" />
+      <label>Number of Months:</label>
+      <input type="number" name="months" />
+    </div>
+
+    <label>State:</label>
+    <select name="state">
+      <option value="">Select State</option>
+      <option value="Dhaka">Dhaka</option>
+      <option value="Chittagong">Chittagong</option>
+      <option value="Gaza">Gaza</option>
+      <option value="West Bank">West Bank</option>
+    </select>
+
+    <label>Country:</label>
+    <select name="country">
+      <option value="">Select Country</option>
+      <option value="Bangladesh">Bangladesh</option>
+      <option value="Palestine">Palestine</option>
+    </select>
+
+    <label>Password:</label>
+    <input type="password" id="password" />
+
+    <label>Confirm Password:</label>
+    <input type="password" id="confirm_password" />
+
+    <label>Comments (Max 200 characters):</label>
+    <textarea id="comments" maxlength="200"></textarea>
+
+    <label>Acknowledge Donation:</label>
+    <div>
+      <input type="radio" name="donation_radio" id="to_honor" /> To Honor
+      <input type="radio" name="donation_radio" id="in_memory_of" /> In Memory Of
+    </div>
+    <input type="text" id="ack_name" placeholder="" />
+
+    <br />
+    <button type="submit">Submit Donation</button>
+    <button type="reset">Reset</button>
+  </form>
+
+
+  <h3>Donation Records</h3>
+  <table id="donationTable">
+    <thead>
+      <tr>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Amount</th>
+        <th>Recurring</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
